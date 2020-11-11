@@ -1,1 +1,0 @@
-The Process journal for the areas of the single player map.

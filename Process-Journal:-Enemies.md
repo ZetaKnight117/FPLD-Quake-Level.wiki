@@ -1,1 +1,1 @@
-enemies
+The process journal for the enemies of the level.

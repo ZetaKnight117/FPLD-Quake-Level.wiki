@@ -10,4 +10,5 @@ The Death Knight will be one of the melee enemies it will be one of the characte
 # Ranged Enemies:
 
 The Grunt will be a enemy that stands still and shoots at the player.
- ![Alt Text](https://github.com/ZetaKnight117/FPLD-Quake-Level/blob/master/Quake%20FpS%20Theme%20Images/range%20enemy.PNG)
+
+![Alt Text](https://github.com/ZetaKnight117/FPLD-Quake-Level/blob/master/Quake%20FpS%20Theme%20Images/range%20enemy.PNG)

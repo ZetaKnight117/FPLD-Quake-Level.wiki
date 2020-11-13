@@ -19,3 +19,9 @@ The Enforcer will be a enemy that stands still and shoots at the player.
 The Ogre will be a heavy enemy that is large and will stands still, takes lots of hits to kill, does lots of damage, and has both a ranged attack and a melee attack.
 
 ![Alt Text](https://github.com/ZetaKnight117/FPLD-Quake-Level/blob/master/Quake%20FpS%20Theme%20Images/heavy%20enemy%20ogre.PNG)
+
+# Swarmer Enemies: 
+
+The Zombie will be the swarmer enemy and they are small, close-range enemies that have low hit points. Good in swarms/groups.
+
+![Alt Text](https://github.com/ZetaKnight117/FPLD-Quake-Level/blob/master/Quake%20FpS%20Theme%20Images/Swarmer%20enemy.PNG)

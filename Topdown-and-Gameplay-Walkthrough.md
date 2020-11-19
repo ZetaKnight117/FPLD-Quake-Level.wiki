@@ -7,6 +7,7 @@ Player can either enter on the top floor from the Armory Room or the bottom floo
 1. When the player enter the top floor they see a new weapon in the middle on the floor.
 1. Once the player get the new weapon 5 ranged enemies will spawn and surround you and you will have to kill them. 
 1. At this point if the player hasn't already been to the bottom floor they can go to the bottom floor and get the key to the next area.
+![Alt Text](https://github.com/ZetaKnight117/FPLD-Quake-Level/blob/master/Quake%20FpS%20Theme%20Images/Top%20lab%20floor.PNG)
 
 ### Bottom Floor 
 1. When the player enter the bottom floor after being in the dungeon they will have to find a key to access to the area.

@@ -13,6 +13,7 @@ Player can either enter on the top floor from the Armory Room or the bottom floo
 1. When the player enter the bottom floor after being in the dungeon they will have to find a key to access to the area.
 1. After you acquire the key you will a heavy enemy will spawn and you will have to kill it.
 1. If the player hasn't already been on the top floor there is a new weapon up there and you will have to kill 5 ranged enemies.
+![Alt Text](https://github.com/ZetaKnight117/FPLD-Quake-Level/blob/master/Quake%20FpS%20Theme%20Images/Bottom%20lab%20floor.PNG)
 
 
 ## Medieval Research room

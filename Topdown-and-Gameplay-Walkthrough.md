@@ -9,8 +9,14 @@ Player can either enter on the top floor from the Armory Room or the bottom floo
 1. At this point if the player hasn't already been to the bottom floor they can go to the bottom floor and get the key to the next area.
 
 ### Bottom Floor 
-1. Test 
-1. Test 2 
+1. When the player enter the bottom floor after being in the dungeon they will have to find a key to access to the area.
+1. After you acquire the key you will a heavy enemy will spawn and you will have to kill it.
+1. If the player hasn't already been on the top floor there is a new weapon up there and you will have to kill 5 ranged enemies.
 
 
 ## Medieval Research room
+1. After coming from the test field you will enter the medieval research room. 
+1. Go pretty go wander around until you reach a certain point in the map and there will be a trap.
+1. The net thing you know 3 knights are coming toward you and you have to kill them all.
+1. Later you will have to do a interaction to access the next floor.
+1. There also an access point to go back into the laboratory as well.

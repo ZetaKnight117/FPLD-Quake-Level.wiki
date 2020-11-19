@@ -19,6 +19,9 @@ Player can either enter on the top floor from the Armory Room or the bottom floo
 ## Medieval Research room
 1. After coming from the test field you will enter the medieval research room. 
 1. Go pretty go wander around until you reach a certain point in the map and there will be a trap.
-1. The net thing you know 3 knights are coming toward you and you have to kill them all.
-1. Later you will have to do a interaction to access the next floor.
+1. There will be two melee enemies that will come after you and you have to kill them.
+1. Next there two button you have to interact with to go the the next part of the area
+1. The next thing you know 3 knights are coming toward you and are by the gate to the next area. So the player will have to kill them.
+1. The you would enter through the gate to the next area.
 1. There also an access point to go back into the laboratory as well.
+![Alt Text](https://github.com/ZetaKnight117/FPLD-Quake-Level/blob/master/Quake%20FpS%20Theme%20Images/Medieval%20Room%20shot.PNG)

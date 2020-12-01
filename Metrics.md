@@ -21,3 +21,5 @@ Page specifically for the Metrics of the Single Player level.
 9. The stair step height is 16 units tall for each step.
 
 10. I'm not sure if I need a ramp or want one but if I do add a ramp the max angle would be 45 degrees.
+
+11. The Ceiling for one of my rooms is 208 units tall and another is 108 units tall.

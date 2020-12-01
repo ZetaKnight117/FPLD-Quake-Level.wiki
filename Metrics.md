@@ -12,4 +12,6 @@ Page specifically for the Metrics of the Single Player level.
 
 5. The height of the Standard cover will 160 units tall.
 
-6. 
+6. The Standard jump up will be 14 units tall.
+
+7. 

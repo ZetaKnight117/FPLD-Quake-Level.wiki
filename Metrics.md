@@ -8,4 +8,8 @@ Page specifically for the Metrics of the Single Player level.
 
 3. The standard path will be 128 units long and 96 units wide.
 
-4. The Door ways will be 96 units wide.
+4. The doorways will be 96 units wide.
+
+5. The height of the standard cover will 160 units tall.
+
+6. 

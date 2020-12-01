@@ -2,7 +2,7 @@ Page specifically for the Metrics of the Single Player level.
 
 ## Metrics Details on the Single Player Level.
 
-1. The Player is be 56 units tall and 32 units wide.
+1. The Player is 56 units tall and 32 units wide.
 
 2. The Narrow path I used is about 128 units long and 64 units wide.
 

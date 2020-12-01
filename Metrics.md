@@ -25,3 +25,6 @@ Page specifically for the Metrics of the Single Player level.
 11. The ceiling for the hallways in between rooms are 208 units tall.
 
 12. The starting room ceiling is 160 units tall.
+
+## Video for the the walkthrough.
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=oZNtQ3uuy4s)](https://www.youtube.com/watch?v=oZNtQ3uuy4s&feature=youtu.be)

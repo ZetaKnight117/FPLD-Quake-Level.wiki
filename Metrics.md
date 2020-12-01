@@ -7,3 +7,5 @@ Page specifically for the Metrics of the Single Player level.
 2. The narrow path I will use will be 128 units long and 64 units wide.
 
 3. The standard path will be 128 units long and 96 units wide.
+
+4. The Door ways will be 96 units wide.

@@ -1,0 +1,1 @@
+Page mainly focused on the Gameplay of the map.

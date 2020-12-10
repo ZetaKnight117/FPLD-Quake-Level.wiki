@@ -13,4 +13,4 @@ This floor is where you get a new weapon but first you have to kill the enemies 
 ### Bottom Floor
 ![Alt Text](https://github.com/ZetaKnight117/FPLD-Quake-Level/blob/master/Quake%20FpS%20Theme%20Images/Areascreenshot.PNG)
 
-When you go to the bottom floor you have two semi bosses to kill. A Ogre and death Knight. After you defeat them you get the key and go to the next area in the level. You are also able to get ammo and health pack in this area as well.
+When you go to the bottom floor you have two semi bosses to kill. A Ogre and a Death Knight. After you defeat them you get the key and go to the next area in the level. You are also able to get ammo and health pack in this area as well.

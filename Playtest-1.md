@@ -1,7 +1,7 @@
 Page for the first play test reviews
 
 
-### The first results
+### The first play test results
 
 I would say that the results were really decent. The play testers said the overall level is pretty good but there is some room for a lot of improvement.
 

@@ -24,7 +24,12 @@ Page specifically for the Metrics of the Single Player level.
 
 11. The ceiling for the hallways in between rooms are 208 units tall.
 
-12. The starting room ceiling is 160 units tall.
+12. The ceilings of the area will be at least 160 units tall and 200 units tall at most.
+
+13. The smallest area which is the starting room ceiling is 272 units long.
+
+14. The biggest room which will be the laboratory will be 672 units long.
+
 
 ## Video for the the walkthrough.
 [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=oZNtQ3uuy4s)](https://www.youtube.com/watch?v=oZNtQ3uuy4s&feature=youtu.be)

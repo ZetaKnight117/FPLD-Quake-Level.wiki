@@ -5,7 +5,8 @@ Page for the first play test reviews
 
 I would say that the results were really decent. The play testers said the overall level is pretty good but there is some room for a lot of improvement.
 
-
+### Layout
+![Alt Text](https://github.com/ZetaKnight117/FPLD-Quake-Level/blob/master/Quake%20FpS%20Theme%20Images/layout%20shot.PNG)
 
 ### The improvements that I need to make.
 

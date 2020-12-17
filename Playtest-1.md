@@ -8,6 +8,9 @@ I would say that the results were really decent. The play testers said the overa
 ### Layout
 ![Alt Text](https://github.com/ZetaKnight117/FPLD-Quake-Level/blob/master/Quake%20FpS%20Theme%20Images/layout%20shot.PNG)
 
+### Pacing
+![Alt Text](https://github.com/ZetaKnight117/FPLD-Quake-Level/blob/master/Quake%20FpS%20Theme%20Images/pacing%20shot.PNG)
+
 ### The improvements that I need to make.
 
 1. Make sure the items are spread out and not bunched up.

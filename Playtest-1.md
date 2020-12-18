@@ -9,8 +9,7 @@ I would say that the results were really decent. The play testers said the overa
 ![Alt Text](https://github.com/ZetaKnight117/FPLD-Quake-Level/blob/master/Quake%20FpS%20Theme%20Images/layout%20shot.PNG)
 
 ### Pacing
-![Alt Text](https://github.com/ZetaKnight117/FPLD-Quake-Level/blob/master/Quake%20FpS%20Theme%20Images/pacing%20shot.PNG)
-
+![Alt Text](https://github.com/ZetaKnight117/FPLD-Quake-Level/blob/master/Quake%20FpS%20Theme%20Images/layout%20shot.PNG
 ### Immersion 
 ![Alt Text](https://github.com/ZetaKnight117/FPLD-Quake-Level/blob/master/Quake%20FpS%20Theme%20Images/Imemersion%20shot.PNG)
 

@@ -9,3 +9,4 @@ The process was very long and at times made me want to give up. But given the fa
 
 This was a great experience and I'm glad that I had the chance to do something like this on my game design journey.
  
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=qM9XWPMHdT8)](https://www.youtube.com/watch?v=qM9XWPMHdT8&feature=youtu.be)
